@@ -1,0 +1,71 @@
+class ExerciseNamesFr {
+  static const Map<String, String> names = {
+    'ex1': 'Développé incliné barre',
+    'ex2': 'Développé couché barre',
+    'ex3': 'Développé incliné haltères',
+    'ex4': 'Développé couché haltères',
+    'ex5': 'Écarté poulie',
+    'ex6': 'Dips pectoraux',
+    'ex7': 'Développé couché haltères',
+    'Ex0': 'Pompes',
+
+    'ex111': 'Tractions',
+    'ex222': 'Tirage vertical prise large',
+    'ex333': 'Soulevé de terre',
+    'ex444': 'Rowing haltères (2 bras)',
+    'ex555': 'Rowing haltère un bras',
+    'ex666': 'Tirage vertical prise serrée',
+    'ex777': 'Rowing barre',
+    'ex888': 'Rowing assis prise serrée',
+    'ex999': 'Rowing assis prise large',
+
+    'ex95': 'Élévations frontales machine',
+    'ex111111': 'Élévations frontales haltères assis',
+    'ex222222': 'Oiseau barre',
+    'ex333333': 'Élévations latérales haltères',
+    'ex444444': 'Oiseau haltères',
+    'ex555555': 'Élévations frontales barre',
+    'ex666666': 'Élévation latérale un bras',
+    'ex777777': 'Élévations latérales poulie',
+    'ex8888881': 'Élévations frontales haltères debout',
+    'ex8888882': 'Élévations frontales poulie',
+
+    'ex11111': 'Curl haltères debout',
+    'ex22222': 'Curl barre debout',
+    'ex33333': 'Curl haltères assis',
+    'ex44444': 'Curl barre EZ',
+    'ex66666': 'Extension triceps poulie',
+    'ex77777': 'Dips banc (poids du corps)',
+    'ex88888': 'Dips triceps',
+    'ex99999': 'Extension triceps haltère',
+    'ex999991': 'Extension triceps poulie',
+    'ex999992': 'Curl barre assis',
+    'ex999993': 'Curl poulie',
+    'ex999994': 'Curl haltère un bras',
+
+    'ex11': 'Squat poids du corps',
+    'ex22': 'Squat barre',
+    'ex33': 'Extension jambes machine',
+    'ex44': 'Leg extension',
+    'ex66': 'Fentes haltères',
+    'ex77': 'Fente haltère',
+    'ex88': 'Échauffement quadriceps (1)',
+    'ex99': 'Échauffement quadriceps (2)',
+    'ex91': 'Squat machine',
+    'ex93': 'Leg curl',
+    'ex94': 'Mollets poids du corps',
+
+    'ex1111': 'Crunchs',
+    'ex2222': 'Relevé de jambes suspendu (2)',
+    'ex3333': 'Abdominaux',
+    'ex4444': 'Rapprochement genoux',
+    'ex5555': 'Relevé de jambes',
+    'ex6666': 'Abdominaux',
+    'ex7777': 'Relevé de jambes suspendu (1)',
+    'ex8888': 'Crunchs vélo',
+  };
+
+  static String get(String id) {
+    return names[id] ?? names[id.toLowerCase()] ?? id;
+  }
+}
